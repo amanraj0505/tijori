@@ -1,0 +1,22 @@
+# Requires an unlocked vault (run after onboarding with a real key, or on a dev vault).
+appId: app.tijori
+---
+- launchApp
+- tapOn:
+    id: "fab"
+- tapOn:
+    id: "type-login"
+- tapOn:
+    id: "field-title"
+- inputText: "Maestro Mail"
+- tapOn:
+    id: "field-username"
+- inputText: "maestro@example.com"
+- tapOn:
+    id: "field-password"
+- inputText: "Correct-Horse-Battery-7"
+- hideKeyboard
+- tapOn:
+    id: "save-item"
+- assertVisible: "Maestro Mail"
+- assertVisible: "Login · edited just now"

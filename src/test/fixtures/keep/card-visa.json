@@ -1,0 +1,10 @@
+{
+  "color": "DEFAULT",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "createdTimestampUsec": 1690000000000000,
+  "userEditedTimestampUsec": 1700000000000000,
+  "title": "",
+  "textContent": "HDFC Regalia credit card\n4111 1111 1111 1111\nExp 12/27\nCVV: 123\nName: TEST USER"
+}

@@ -1,0 +1,15 @@
+{
+  "color": "DEFAULT",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": true,
+  "createdTimestampUsec": 1690000000000000,
+  "userEditedTimestampUsec": 1700000000000000,
+  "title": "Office Wi-Fi",
+  "textContent": "Network: FakeOffice\nPass: guest-pass-123\nSecurity: WPA3\nAsk reception for the guest card",
+  "labels": [
+    {
+      "name": "Work"
+    }
+  ]
+}

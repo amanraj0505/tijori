@@ -1,0 +1,21 @@
+appId: app.tijori
+---
+- launchApp
+- tapOn:
+    id: "open-settings"
+- tapOn:
+    id: "open-backup"
+- tapOn:
+    id: "export-backup"
+- tapOn:
+    id: "export-master"
+- inputText: "Maestro test vault 2026!"
+- hideKeyboard
+- tapOn:
+    id: "export-run"
+# System "Save to" picker (DocumentsUI)
+- tapOn: "SAVE"
+- extendedWaitUntil:
+    visible:
+      id: "backup-verified"
+    timeout: 20000

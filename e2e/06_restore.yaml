@@ -1,0 +1,22 @@
+appId: app.tijori
+---
+- launchApp
+- tapOn:
+    id: "open-settings"
+- tapOn:
+    id: "open-backup"
+- tapOn:
+    id: "restore-backup"
+- tapOn:
+    id: "restore-pick"
+- tapOn: "tijori-backup-.*\\.tijori"
+- tapOn:
+    id: "restore-password"
+- inputText: "Maestro test vault 2026!"
+- tapOn:
+    id: "restore-open"
+- assertVisible:
+    id: "restore-found"
+- tapOn:
+    id: "restore-merge"
+- assertVisible: "Restored .* items.*"

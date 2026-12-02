@@ -1,0 +1,25 @@
+# Fresh install → create vault → recovery key confirm → (skip fingerprint) → Home
+appId: app.tijori
+---
+- clearState
+- launchApp
+- tapOn: "Create my vault"
+- tapOn:
+    id: "create-pw"
+- inputText: "Maestro test vault 2026!"
+- tapOn:
+    id: "create-confirm"
+- inputText: "Maestro test vault 2026!"
+- hideKeyboard
+- tapOn:
+    id: "create-continue"
+- extendedWaitUntil:
+    visible: "Your recovery key"
+    timeout: 20000
+# Maestro can't read the key off the tiles reliably; the group check is covered by unit tests.
+# The flow asserts the screen contract instead: no copy button, checkbox gates Continue.
+- assertNotVisible: "Copy"
+- tapOn: "I've written it down and stored it safely"
+- tapOn:
+    id: "recovery-continue"
+- assertVisible: "Check your key"

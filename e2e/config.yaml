@@ -1,0 +1,8 @@
+flows:
+  - "01_onboarding.yaml"
+  - "02_add_login.yaml"
+  - "03_copy_password.yaml"
+  - "04_lock_unlock.yaml"
+  - "05_export.yaml"
+  - "06_restore.yaml"
+  - "07_keep_import.yaml"

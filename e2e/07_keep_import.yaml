@@ -1,0 +1,25 @@
+# Push fixtures first:  adb push src/test/fixtures/keep /sdcard/Download/Keep
+appId: app.tijori
+---
+- launchApp
+- tapOn:
+    id: "open-settings"
+- tapOn:
+    id: "open-backup"
+- tapOn:
+    id: "keep-import"
+- tapOn:
+    id: "keep-pick"
+- tapOn: "Keep"
+- tapOn: "USE THIS FOLDER"
+- tapOn: "ALLOW"
+- repeat:
+    while:
+      visible:
+        id: "keep-save-suggested"
+    commands:
+      - tapOn:
+          id: "keep-save-suggested"
+- assertVisible: "Now remove the plaintext copies"
+- assertVisible:
+    id: "keep-summary"

@@ -1,0 +1,10 @@
+{
+  "color": "DEFAULT",
+  "isTrashed": true,
+  "isPinned": false,
+  "isArchived": false,
+  "createdTimestampUsec": 1690000000000000,
+  "userEditedTimestampUsec": 1700000000000000,
+  "title": "Old Gmail",
+  "textContent": "username: old.test@gmail.com\npassword: fake-old-pass"
+}

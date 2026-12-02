@@ -1,0 +1,23 @@
+appId: app.tijori
+---
+- launchApp
+- tapOn:
+    id: "lock-now"
+- assertVisible: "Locked"
+- runFlow:
+    when:
+      visible: "Use master password"
+    commands:
+      - pressKey: back
+      - tapOn: "Use master password"
+- tapOn:
+    id: "unlock-password"
+- inputText: "wrong password"
+- tapOn:
+    id: "unlock-submit"
+- assertVisible: "That's not it. Try again."
+- eraseText
+- inputText: "Maestro test vault 2026!"
+- tapOn:
+    id: "unlock-submit"
+- assertVisible: "Recent"

@@ -1,0 +1,18 @@
+{
+  "color": "DEFAULT",
+  "isTrashed": false,
+  "isPinned": false,
+  "isArchived": false,
+  "createdTimestampUsec": 1690000000000000,
+  "userEditedTimestampUsec": 1700000000000000,
+  "title": "HDFC savings",
+  "textContent": "A/c no: 50100123456789\nIFSC: HDFC0001234\nBranch: Koramangala\nCustomer ID: 12345678\nPassword: FakeNet@123\nMPIN: 4321",
+  "labels": [
+    {
+      "name": "Bank"
+    },
+    {
+      "name": "Finance"
+    }
+  ]
+}
